@@ -1,0 +1,6 @@
+# secrets
+.env
+
+# big or private data
+*.db
+data/
