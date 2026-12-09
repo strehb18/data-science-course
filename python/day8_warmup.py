@@ -25,7 +25,7 @@ print(playoff_teams_by_conf([]))     # {}
 
 def avg_points_for(rows):
     if len(rows) == 0:
-        rows = None
+        return None
     points = 0
     teams = len(rows)
     for row in rows: 
