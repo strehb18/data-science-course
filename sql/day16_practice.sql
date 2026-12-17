@@ -101,7 +101,7 @@ SELECT CASE
 			END AS status, 
 		COUNT(team_id) AS teams, 
 		SUM(CASE WHEN points_for >= 400 THEN 1 ELSE 0 END) AS scored_400, 
-		ROUND(100.0 * (SUM(CASE WHEN points_for >= 400 THEN 1 ELSE 0 END) / COUNT(team_id)), 1) AS pct_400 
+		ROUND(100.0 * SUM(CASE WHEN points_for >= 400 THEN 1 ELSE 0 END) / COUNT(team_id), 1) AS pct_400 
 FROM season_copy 
 GROUP BY status
 ORDER BY pct_400 DESC;
@@ -175,6 +175,14 @@ WITH numbered AS (
 SELECT entry_id, entry_date, player, team_pick
 FROM numbered
 WHERE copy_num > 1;  
+
+SELECT t.team_id, COUNT(p.team_id) AS times_picked
+FROM teams t
+LEFT JOIN pool_flat p
+	ON t.team_id = p.team_id
+WHERE t.conference = 'AFC'
+GROUP BY t.team_id
+ORDER BY times_picked DESC, t.team_id;
 
 SELECT t.team_id
 FROM teams t 
