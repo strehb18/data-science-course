@@ -87,3 +87,10 @@ results = ["W", "L", "W", "W", "L", "W"]
 print(game_to_reach(results, 3))   # expect 4
 print(game_to_reach(results, 4))   # expect 6
 print(game_to_reach(results, 5))   # expect None
+
+
+count = 0
+for w in [10, 7, 12, 9]:
+    if w >= 10:
+        count += 1
+    print(count)
