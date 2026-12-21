@@ -167,3 +167,15 @@ WITH running_wins AS (
 SELECT player, game_date, team_id, result, wins_so_far 
 FROM running_wins
 ;
+
+SELECT COUNT(*) FROM standings WHERE points_for > (SELECT AVG(points_for) FROM standings);
+
+SELECT t.conference, COUNT(*) AS total_400
+FROM standings s
+JOIN teams t ON t.team_id = s.team_id
+WHERE s.points_for >= 400 
+GROUP BY t.conference;
+
+SELECT typeof(14), typeof('14'), typeof(14.0), typeof(NULL);
+
+SELECT COUNT(*) 
