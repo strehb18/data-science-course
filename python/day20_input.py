@@ -42,7 +42,7 @@
 #     print(f"{player}: {ypc:.1f} yards per carry")
 
 # def top_n(scores, n):
-#     order = sorted(scores, reverse=TRUE) 
+#     order = sorted(scores, reverse=True) 
 #     return order[:n]
 
 # # Plan: Set up is not. Guard is the important part. 
