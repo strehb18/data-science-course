@@ -45,3 +45,18 @@ def count_winning(teams):
     return len([row for row in teams if row["wins"] >= 9])
 
 print(count_winning(nfc))
+
+a = [{"team": "JAX", "wins": 13}, {"team": "HOU", "wins": 12}, {"team": "TEN", "wins": 3}]
+b = [{"team": "TEN", "wins": 3}, {"team": "JAX", "wins": 13}, {"team": "HOU", "wins": 12}]
+
+def most_wins(rows):
+    best = rows[0]
+    for row in rows:
+        if row["wins"] > best["wins"]:
+            best = row
+    return best["team"]
+
+print(most_wins(a))
+print(most_wins(b))
+
+

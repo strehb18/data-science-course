@@ -1,0 +1,45 @@
+{
+  "pool": "Sunday Picks",
+  "season": 2025,
+  "players": [
+    {
+      "name": "Ann",
+      "paid": true,
+      "record": {
+        "wins": 4,
+        "losses": 1
+      },
+      "picks": [
+        "KC",
+        "DEN",
+        "SEA"
+      ]
+    },
+    {
+      "name": "Ben",
+      "paid": false,
+      "record": {
+        "wins": 4,
+        "losses": 2
+      },
+      "picks": [
+        "BUF",
+        "NYJ"
+      ]
+    },
+    {
+      "name": "Cara",
+      "paid": true,
+      "record": {
+        "wins": 4,
+        "losses": 1
+      },
+      "picks": [
+        "PHI",
+        "JAX",
+        "DET",
+        "LAR"
+      ]
+    }
+  ]
+}
