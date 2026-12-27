@@ -1,0 +1,36 @@
+{
+  "league": "Fourth and Long",
+  "season": 2025,
+  "managers": [
+    {
+      "name": "Ann",
+      "paid": true,
+      "record": {"wins": 9, "losses": 5},
+      "roster": [
+        {"player": "Reed", "pos": "QB", "points": 21},
+        {"player": "Cole", "pos": "RB", "points": 14},
+        {"player": "Hays", "pos": "WR", "points": 8}
+      ]
+    },
+    {
+      "name": "Ben",
+      "paid": false,
+      "record": {"wins": 6, "losses": 8},
+      "roster": [
+        {"player": "Diaz", "pos": "QB", "points": 17},
+        {"player": "Webb", "pos": "WR", "points": 19}
+      ]
+    },
+    {
+      "name": "Cara",
+      "paid": true,
+      "record": {"wins": 11, "losses": 3},
+      "roster": [
+        {"player": "Lamb", "pos": "QB", "points": 25},
+        {"player": "Pope", "pos": "RB", "points": 6},
+        {"player": "York", "pos": "WR", "points": 12},
+        {"player": "Nash", "pos": "TE", "points": 9}
+      ]
+    }
+  ]
+}
