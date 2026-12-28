@@ -64,15 +64,15 @@ pa_under_320 = [{"team": row["team"], "pa": row["pa"]} for row in teams if row["
 
 # # A6
 
-# with open("data/day24_defense.txt", "w") as f: 
-#     for team in pa_under_320: 
-#         f.write(team["team"] + "\n")
+with open("data/day24_defense.txt", "w") as f: 
+    for team in pa_under_320: 
+        f.write(team["team"] + "\n")
 
-# with open("data/day24_defense.txt") as f: 
-#     codes = [team.strip() for team in f]
+with open("data/day24_defense.txt") as f: 
+    codes = [team.strip() for team in f]
 
-# print(codes) 
-# print(len(codes))
+print(codes) 
+print(len(codes))
 
 # B2 
 with open("data/fantasy.json") as f:
