@@ -60,3 +60,11 @@ print(most_wins(a))
 print(most_wins(b))
 
 
+teams = ["kc", "buf"]
+print([t.upper() for t in teams])
+print(len(teams))
+
+def average(nums):
+    if len(nums) == 0:
+        return None 
+    return sum(nums) / len(nums)

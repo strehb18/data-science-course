@@ -40,5 +40,5 @@ class Team:
         return f"{self.wins}-{self.losses}"
 
 
-buf = Team("BUF", 12, 5)
-print(BUF.record())
+# buf = Team("BUF", 12, 5)
+# print(BUF.record())

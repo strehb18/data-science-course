@@ -17,22 +17,19 @@ print(first_week_over(points, 68))   # 4  (the last week)
 print(first_week_over(points, 78))   # None
 print(first_week_over([], 10))       # None
 
-# 1. 
-# 2. 
+# 1. set up tiers ={} to be an empty dictionary and tier=[] to be an empty list containing what tier it was
+# 2. need to see all rows. 
 
 def count_by_tier(rows):
     tiers = {}
-    tier = []
     for row in rows: 
         if row["wins"] >= 12:
             tier = 'elite'
-            tiers[tier] = tiers.get(tier, 0) + 1
         elif row["wins"] >= 9:
-            tier = 'winning'  
-            tiers[tier] = tiers.get(tier, 0) + 1  
+            tier = 'winning'   
         else: 
             tier = 'losing'
-            tiers[tier] = tiers.get(tier, 0) + 1
+        tiers[tier] = tiers.get(tier, 0) + 1    
     return tiers
         
 rows = [{"team": "JAX", "wins": 13}, {"team": "KC", "wins": 6},
