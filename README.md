@@ -1,6 +1,6 @@
-Data Science Course
+# Data Science Course
 
-This is a self built course used to improve data skills and to help me better learn and understand all aspects of Data Analytics. This course contains all required aspects of being a data scientist, analyst, or engineer. 
+A self-study course I'm using to build my data skills. It covers Python and SQL, with projects that use real NFL and MLB data. 
 
 - data 
     contains raw data to use for exercises 
