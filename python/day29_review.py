@@ -14,12 +14,12 @@ american = [team["name"] for team in teams if team["league"]["name"] == "America
 
 # print(len(american))
 
-# rows = [{"team": "GB", "wins": 9}, {"team": "SF", "wins": 12}]
+rows = [{"team": "GB", "wins": 9}, {"team": "SF", "wins": 12}]
 
-# with open("data/day29_teams.csv", "w", newline="") as f:
-#     writer = csv.DictWriter(f, fieldnames=["team", "wins"])
-#     writer.writeheader()
-#     writer.writerows(rows)
+with open("data/day29_teams.csv", "w", newline="") as f:
+    writer = csv.DictWriter(f, fieldnames=["team", "wins"]) 
+    writer.writeheader()
+    writer.writerows(rows) 
 
 rows = [{"team": "SEA", "wins": 14}, {"team": "GB", "wins": 9}]
 
